@@ -1,53 +1,58 @@
 # Code-Crumbs
 
-### I thought to make a small repo related to some basic programs in cpp and py just for fun, because WHY NOT!
+A small collection of C++ and Python console programs, written for fun and practice, because why not!
 
-A collection of lightweight C++ programs, small console utilities, and logic drills.
+## C++ programs (`cpp/`)
 
----
+| File | What it does |
+|---|---|
+| `Calci.cpp` | Calculator with powers, factorials and squares |
+| `Guess.cpp` | Guess the number between 1 and 100 |
+| `expense.cpp` | Compares income with spending |
+| `manger.cpp` | Student records with marks in five subjects |
+| `marks.cpp` | Class marks: average and top student |
+| `quiz.cpp` | A short general quiz |
+| `rps.cpp` | Rock, paper, scissors against the computer |
+| `snake.cpp` | Snake in the terminal, played with WASD |
+| `tic-tac-toe.cpp` | Tic-tac-toe against the computer |
+| `todo.cpp` | To-do list |
 
-## 📁 Repository Structure
+## Python programs (`python/`)
 
-```text
-Shorties/
-├── cpp/       # Source code files (.cpp)
-└── exe/       # Compiled binary executables (.exe)
+| File | What it does |
+|---|---|
+| `bank.py` | Accounts, deposits, withdrawals, transfers and history |
+| `lib.py` | Library books, members and borrowing |
+| `shop.py` | Shop stock and sales |
+
+## How to run
+
+```bash
+git clone https://github.com/Diyan4444/Code-Crumbs.git
+cd Code-Crumbs
 ```
 
-### 📂 cpp/ — Source Code
-Contains the source code files for the C++ programs.
+**C++** (needs a compiler such as `g++`):
 
-- **grade.cpp**: Student management console utility to add/remove student records, add marks for 5 subjects, and compute final grades.
-
-### 📂 exe/ — Executables
-The `exe` folder signifies the executable format for the compiled C++ code. It contains the generated Windows binaries so you can run the programs directly without needing to recompile them each time.
-
----
-
-## 🚀 How to Run
-
-### 1. Run Pre-compiled Binaries (Windows)
-Navigate to the `exe/` folder and execute the binary directly:
-
-```powershell
-cd exe
-.\grade.exe
+```bash
+g++ -std=c++17 cpp/quiz.cpp -o quiz
+./quiz        # Windows: .\quiz.exe
 ```
 
-### 2. Compile and Run from Source
-If you want to compile the code yourself using a C++ compiler like `g++`:
+**Python** (needs Python 3; `lib.py` and `shop.py` also need NumPy):
 
-1. Move to the source folder:
-   ```bash
-   cd cpp
-   ```
+```bash
+pip install -r requirements.txt
+python python/bank.py
+```
 
-2. Compile the file (outputting into the `exe/` directory):
-   ```bash
-   g++ grade.cpp -o name.exe
-   ```
+These are practice programs: data lasts only while the program runs, and passwords in `bank.py` are not
+protected, so don't enter real ones.
 
-3. Run the compiled program:
-   ```powershell
-   .\name.exe
-   ```
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[MIT](LICENSE)

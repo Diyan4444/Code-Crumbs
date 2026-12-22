@@ -1,0 +1,15 @@
+# Compiled programs
+*.exe
+*.out
+*.o
+*.obj
+build/
+
+# Python
+__pycache__/
+.venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
